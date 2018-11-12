@@ -22,11 +22,11 @@ react-nactive环境安装
 
 > 报错时 引用 以下 shell
 >
-  react-native init AwesomeProject
-    cd AwesomeProject
-    react-native run-android
-    启动：react-native run-android安装项目
-    cd android && gradlew clean && cd .. && react-native run-android
+  > react-native init AwesomeProject
+  > cd AwesomeProject
+   > react-native run-android
+   > 启动：react-native run-android安装项目
+   > cd android && gradlew clean && cd .. && react-native run-android
 > shell end
     
     SplashScreenReactPackage
