@@ -21,6 +21,7 @@ react-nactive环境安装
     adb devices
 
 > 报错时 引用 以下 shell
+>
   react-native init AwesomeProject
     cd AwesomeProject
     react-native run-android
