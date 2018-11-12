@@ -34,7 +34,7 @@ _`react-native init AwesomeProject`_
     BarcodeScannerPackage
     
     夜神需要修改IP地址为个人本机IP：8081
-    如果安装出错，安装全局插件：rimraf   npm install -g rimraf
+    如果安装出错，安装全局插件：rimraf   `npm install -g rimraf`
     删除 node_modules  ：   rimraf node_modules 
     其他问题处理方式
     npm add react@16.0.0-alpha.12
